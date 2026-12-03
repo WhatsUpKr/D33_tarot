@@ -8,4 +8,4 @@ Tarot français en ligne, de 3 à 5 joueurs, sans compte : la page de l'hôte fa
 2. Copie le lien d'invitation et envoie-le à tes amis.
 3. Garde ta page ouverte pendant la partie : c'est elle qui héberge la table.
 
-Tout tient dans `index.html` (règles FFT, robots, connexion entre joueurs via PeerJS).
+Tout tient dans `index.html` (règles FFT, robots). Les échanges passent par des relais MQTT publics gratuits (EMQX, HiveMQ, Eclipse) : ça marche sur tous les réseaux, Wi-Fi comme 4G.
